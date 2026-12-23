@@ -1,0 +1,82 @@
+[
+ {
+  "id": "wwise-ue",
+  "name": "Wwise integration",
+  "vendor": "Audiokinetic",
+  "engine": "unreal",
+  "paths": [
+   "plugins/wwise/"
+  ]
+ },
+ {
+  "id": "fmod-ue",
+  "name": "FMOD Studio integration",
+  "vendor": "Firelight Technologies",
+  "engine": "unreal",
+  "paths": [
+   "plugins/fmodstudio/",
+   "plugins/fmod/"
+  ]
+ },
+ {
+  "id": "varest",
+  "name": "VaRest",
+  "vendor": "ufna",
+  "engine": "unreal",
+  "paths": [
+   "plugins/varest/"
+  ]
+ },
+ {
+  "id": "electronic-nodes",
+  "name": "Electronic Nodes",
+  "vendor": "Hunter Kaplan",
+  "engine": "unreal",
+  "paths": [
+   "plugins/electronicnodes/"
+  ]
+ },
+ {
+  "id": "advanced-sessions",
+  "name": "Advanced Sessions plugin",
+  "vendor": "mordentral",
+  "engine": "unreal",
+  "paths": [
+   "plugins/advancedsessions/",
+   "plugins/advancedsteamsessions/"
+  ]
+ },
+ {
+  "id": "nvidia-dlss",
+  "name": "NVIDIA DLSS / Streamline",
+  "vendor": "NVIDIA",
+  "engine": "unreal",
+  "paths": [
+   "plugins/dlss/",
+   "plugins/streamline/",
+   "plugins/dlssmoviecapture/"
+  ]
+ },
+ {
+  "id": "quixel-content",
+  "name": "Quixel Megascans / Bridge content",
+  "vendor": "Quixel",
+  "engine": "unreal",
+  "paths": [
+   "content/quixel/",
+   "content/megascans/",
+   "content/msassets/"
+  ]
+ },
+ {
+  "id": "fab-content",
+  "name": "Fab / Marketplace content packs",
+  "vendor": "Epic Games",
+  "engine": "unreal",
+  "paths": [
+   "content/fab/"
+  ],
+  "confidence": "medium",
+  "note": "Fab downloads land in Content/Fab/; studios rarely use that name for own content"
+ }
+]

@@ -1,0 +1,224 @@
+[
+ {
+  "id": "imgui",
+  "name": "Dear ImGui",
+  "vendor": "ocornut",
+  "dir_names": [
+   "imgui"
+  ],
+  "files": [
+   "imgui.cpp",
+   "imgui.h",
+   "imgui_draw.cpp",
+   "imgui_widgets.cpp",
+   "imgui_tables.cpp",
+   "imgui_internal.h"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "zlib",
+  "name": "zlib",
+  "vendor": "Gailly & Adler",
+  "dir_names": [
+   "zlib"
+  ],
+  "files": [
+   "zlib.h",
+   "deflate.c",
+   "inflate.c",
+   "inftrees.c",
+   "adler32.c",
+   "crc32.c",
+   "zutil.c"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "libpng",
+  "name": "libpng",
+  "vendor": "PNG Group",
+  "dir_names": [
+   "libpng",
+   "png"
+  ],
+  "files": [
+   "png.h",
+   "pngread.c",
+   "pngwrite.c",
+   "pngrutil.c",
+   "pngset.c",
+   "pngget.c"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "freetype",
+  "name": "FreeType",
+  "vendor": "FreeType Project",
+  "dir_names": [
+   "freetype",
+   "freetype2"
+  ],
+  "files": [
+   "ftobjs.c",
+   "ftbase.c",
+   "ftglyph.c",
+   "ft2build.h",
+   "ftoutln.c"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "lua",
+  "name": "Lua",
+  "vendor": "PUC-Rio",
+  "dir_names": [
+   "lua"
+  ],
+  "files": [
+   "lua.h",
+   "lapi.c",
+   "lvm.c",
+   "lstate.c",
+   "lparser.c",
+   "lgc.c",
+   "ltable.c"
+  ],
+  "min_files": 4
+ },
+ {
+  "id": "sqlite",
+  "name": "SQLite amalgamation",
+  "vendor": "SQLite",
+  "dir_names": [
+   "sqlite",
+   "sqlite3"
+  ],
+  "files": [
+   "sqlite3.c",
+   "sqlite3.h",
+   "sqlite3ext.h"
+  ],
+  "min_files": 2
+ },
+ {
+  "id": "sdl2",
+  "name": "SDL2",
+  "vendor": "libsdl.org",
+  "dir_names": [
+   "sdl",
+   "sdl2"
+  ],
+  "files": [
+   "sdl.h",
+   "sdl_video.h",
+   "sdl_events.h",
+   "sdl_render.h"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "glm",
+  "name": "GLM",
+  "vendor": "G-Truc",
+  "dir_names": [
+   "glm"
+  ],
+  "files": [
+   "glm.hpp",
+   "vec3.hpp",
+   "mat4x4.hpp",
+   "quaternion.hpp"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "rapidjson",
+  "name": "RapidJSON",
+  "vendor": "Tencent",
+  "dir_names": [
+   "rapidjson"
+  ],
+  "files": [
+   "document.h",
+   "writer.h",
+   "reader.h",
+   "stringbuffer.h"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "nlohmann-json",
+  "name": "nlohmann/json",
+  "vendor": "Niels Lohmann",
+  "dir_names": [
+   "nlohmann"
+  ],
+  "files": [
+   "json.hpp",
+   "json_fwd.hpp"
+  ],
+  "min_files": 1
+ },
+ {
+  "id": "box2d",
+  "name": "Box2D",
+  "vendor": "Erin Catto",
+  "dir_names": [
+   "box2d"
+  ],
+  "files": [
+   "b2_world.h",
+   "b2_body.h",
+   "b2_fixture.h",
+   "b2_world.cpp"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "bullet-physics",
+  "name": "Bullet Physics",
+  "vendor": "Erwin Coumans",
+  "dir_names": [
+   "bullet",
+   "bullet3"
+  ],
+  "files": [
+   "btbulletcollisioncommon.h",
+   "btbulletdynamicscommon.h",
+   "btrigidbody.h",
+   "btdiscretedynamicsworld.h"
+  ],
+  "min_files": 2
+ },
+ {
+  "id": "openal-soft",
+  "name": "OpenAL Soft",
+  "vendor": "kcat",
+  "dir_names": [
+   "openal",
+   "openal-soft"
+  ],
+  "files": [
+   "al.h",
+   "alc.h",
+   "alext.h"
+  ],
+  "min_files": 2
+ },
+ {
+  "id": "glfw",
+  "name": "GLFW",
+  "vendor": "GLFW",
+  "dir_names": [
+   "glfw"
+  ],
+  "files": [
+   "glfw3.h",
+   "glfw3native.h",
+   "glfw_config.h"
+  ],
+  "min_files": 1
+ }
+]

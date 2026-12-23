@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>game-profiler</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#profile">LH2 <span>game-profiler</span></a>
+    <div class="nav-pill" id="tabs">
+      <a href="#profile" data-tab="profile">Profile</a>
+      <a href="#jobs" data-tab="jobs">Jobs</a>
+      <a href="#runs" data-tab="runs">Runs</a>
+    </div>
+    <span class="ver" id="ver"></span>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="tab-profile" class="tab">
+    <h1>Profile a <em>game</em></h1>
+    <p class="lede">Code, blueprints, assets, engine and history. Runs on this machine; nothing leaves it.</p>
+    <div class="grid2">
+      <div class="card">
+        <h2>Source</h2>
+        <div class="crumbs" id="crumbs"></div>
+        <ul class="browse" id="browse"></ul>
+      </div>
+      <div class="card">
+        <h2>Run</h2>
+        <label>Selected folder<input id="f-source" readonly placeholder="pick a folder on the left"></label>
+        <label>Output name<input id="f-name" placeholder="defaults to folder name"></label>
+        <label>VCS
+          <select id="f-vcs"></select>
+        </label>
+        <div class="checks">
+          <label class="chk"><input type="checkbox" id="f-strict"> strict (exit 6 if not comparable)</label>
+          <label class="chk"><input type="checkbox" id="f-noresume"> no resume</label>
+        </div>
+        <div class="row">
+          <button class="btn" id="b-profile">Run profile</button>
+          <button class="btn ghost" id="b-audit">Audit only</button>
+        </div>
+        <p class="msg" id="f-msg"></p>
+        <h2 class="sp">Tools on this host</h2>
+        <div class="tools" id="tools"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-jobs" class="tab">
+    <h1>Jobs</h1>
+    <div class="grid2 wide-r">
+      <div class="card"><table id="jobs"><thead><tr><th>Name</th><th>Kind</th><th>Status</th><th>Started</th></tr></thead><tbody></tbody></table></div>
+      <div class="card">
+        <div class="row between"><h2 id="j-title">Log</h2><button class="btn ghost sm" id="b-cancel" hidden>Cancel</button></div>
+        <pre class="log" id="j-log">Select a job.</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-runs" class="tab">
+    <h1>Runs</h1>
+    <div class="row between">
+      <p class="lede" style="margin:0">Select several to compare.</p>
+      <a class="btn ghost sm disabled" id="b-compare" href="#">Compare selected (CSV)</a>
+    </div>
+    <div class="card"><table id="runs"><thead><tr><th></th><th>Run</th><th>VCS</th><th>Engine</th><th class="n">Commits</th><th class="n">LOC authored</th><th class="n">LOC vendored</th><th>Comparable</th></tr></thead><tbody></tbody></table></div>
+    <div class="card" id="detail" hidden>
+      <div class="row between"><h2 id="d-title"></h2>
+        <div class="row"><button class="btn ghost sm" id="b-verify">Verify</button><span id="d-dl"></span></div></div>
+      <div class="stats" id="d-stats"></div>
+      <h2 class="sp">Report</h2>
+      <pre class="log" id="d-report"></pre>
+      <p class="msg" id="d-verify"></p>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

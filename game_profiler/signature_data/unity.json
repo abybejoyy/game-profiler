@@ -1,0 +1,404 @@
+[
+ {
+  "id": "dotween",
+  "name": "DOTween",
+  "vendor": "Demigiant",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/demigiant/",
+   "assets/demigiant/"
+  ],
+  "dir_names": [
+   "dotween",
+   "dotweenpro"
+  ],
+  "files": [
+   "dotween.dll",
+   "dotween.xml",
+   "dotweenmoduleui.cs",
+   "dotweenmodulephysics.cs",
+   "dotweenmodulesprite.cs",
+   "dotweenmoduleaudio.cs",
+   "dotweenmodule2d.cs"
+  ]
+ },
+ {
+  "id": "odin-inspector",
+  "name": "Odin Inspector",
+  "vendor": "Sirenix",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/sirenix/",
+   "assets/sirenix/"
+  ]
+ },
+ {
+  "id": "amplify-shader-editor",
+  "name": "Amplify Shader Editor",
+  "vendor": "Amplify Creations",
+  "engine": "unity",
+  "paths": [
+   "assets/amplifyshadereditor/"
+  ]
+ },
+ {
+  "id": "mirror",
+  "name": "Mirror Networking",
+  "vendor": "Mirror",
+  "engine": "unity",
+  "paths": [
+   "assets/mirror/"
+  ],
+  "dir_names": [
+   "mirror"
+  ],
+  "files": [
+   "networkmanager.cs",
+   "networkserver.cs",
+   "networkclient.cs",
+   "networkbehaviour.cs",
+   "networkidentity.cs"
+  ],
+  "min_files": 3
+ },
+ {
+  "id": "photon",
+  "name": "Photon (PUN / Realtime)",
+  "vendor": "Exit Games",
+  "engine": "unity",
+  "paths": [
+   "assets/photon/",
+   "assets/photon unity networking/",
+   "assets/plugins/photon/"
+  ]
+ },
+ {
+  "id": "fishnet",
+  "name": "Fish-Networking",
+  "vendor": "FirstGearGames",
+  "engine": "unity",
+  "paths": [
+   "assets/fishnet/"
+  ]
+ },
+ {
+  "id": "spine-runtime",
+  "name": "Spine runtime",
+  "vendor": "Esoteric Software",
+  "engine": "unity",
+  "paths": [
+   "assets/spine/"
+  ],
+  "dir_names": [
+   "spine-unity",
+   "spine-csharp"
+  ],
+  "name_sufficient": true
+ },
+ {
+  "id": "easy-save",
+  "name": "Easy Save",
+  "vendor": "Moodkie",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/easysave3/",
+   "assets/easysave3/"
+  ]
+ },
+ {
+  "id": "pixel-crushers",
+  "name": "Pixel Crushers (Dialogue System etc.)",
+  "vendor": "Pixel Crushers",
+  "engine": "unity",
+  "paths": [
+   "assets/pixel crushers/",
+   "assets/plugins/pixel crushers/"
+  ]
+ },
+ {
+  "id": "feel",
+  "name": "Feel / MMFeedbacks",
+  "vendor": "More Mountains",
+  "engine": "unity",
+  "paths": [
+   "assets/feel/",
+   "assets/moremountains/",
+   "assets/plugins/moremountains/"
+  ]
+ },
+ {
+  "id": "firebase-unity",
+  "name": "Firebase Unity SDK",
+  "vendor": "Google",
+  "engine": "unity",
+  "paths": [
+   "assets/firebase/",
+   "assets/plugins/firebase/"
+  ]
+ },
+ {
+  "id": "google-play-games",
+  "name": "Google Play Games plugin",
+  "vendor": "Google",
+  "engine": "unity",
+  "paths": [
+   "assets/googleplaygames/"
+  ]
+ },
+ {
+  "id": "external-dependency-manager",
+  "name": "External Dependency Manager (Play Services Resolver)",
+  "vendor": "Google",
+  "engine": "unity",
+  "paths": [
+   "assets/externaldependencymanager/",
+   "assets/playservicesresolver/"
+  ]
+ },
+ {
+  "id": "applovin-max",
+  "name": "AppLovin MAX SDK",
+  "vendor": "AppLovin",
+  "engine": "unity",
+  "paths": [
+   "assets/maxsdk/"
+  ]
+ },
+ {
+  "id": "facebook-sdk",
+  "name": "Facebook SDK for Unity",
+  "vendor": "Meta",
+  "engine": "unity",
+  "paths": [
+   "assets/facebook/",
+   "assets/facebooksdk/"
+  ]
+ },
+ {
+  "id": "appsflyer",
+  "name": "AppsFlyer SDK",
+  "vendor": "AppsFlyer",
+  "engine": "unity",
+  "paths": [
+   "assets/appsflyer/"
+  ]
+ },
+ {
+  "id": "adjust",
+  "name": "Adjust SDK",
+  "vendor": "Adjust",
+  "engine": "unity",
+  "paths": [
+   "assets/adjust/"
+  ]
+ },
+ {
+  "id": "ironsource",
+  "name": "ironSource SDK",
+  "vendor": "ironSource",
+  "engine": "unity",
+  "paths": [
+   "assets/ironsource/",
+   "assets/lunasdk/"
+  ]
+ },
+ {
+  "id": "steamworks-net",
+  "name": "Steamworks.NET",
+  "vendor": "rlabrecque",
+  "engine": "unity",
+  "dir_names": [
+   "steamworks.net"
+  ],
+  "name_sufficient": true,
+  "paths": [
+   "assets/plugins/steamworks.net/",
+   "assets/steamworks.net/"
+  ]
+ },
+ {
+  "id": "facepunch-steamworks",
+  "name": "Facepunch.Steamworks",
+  "vendor": "Facepunch",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/facepunch.steamworks/",
+   "assets/facepunch.steamworks/"
+  ]
+ },
+ {
+  "id": "rewired",
+  "name": "Rewired",
+  "vendor": "Guavaman",
+  "engine": "unity",
+  "paths": [
+   "assets/rewired/"
+  ]
+ },
+ {
+  "id": "incontrol",
+  "name": "InControl",
+  "vendor": "Gallant Games",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/incontrol/",
+   "assets/incontrol/"
+  ]
+ },
+ {
+  "id": "i2-localization",
+  "name": "I2 Localization",
+  "vendor": "Inter Illusion",
+  "engine": "unity",
+  "paths": [
+   "assets/i2/",
+   "assets/plugins/i2/"
+  ]
+ },
+ {
+  "id": "unitask",
+  "name": "UniTask",
+  "vendor": "Cysharp",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/unitask/",
+   "assets/unitask/"
+  ]
+ },
+ {
+  "id": "unirx",
+  "name": "UniRx",
+  "vendor": "neuecc",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/unirx/",
+   "assets/unirx/"
+  ]
+ },
+ {
+  "id": "zenject",
+  "name": "Zenject / Extenject",
+  "vendor": "Modest Tree",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/zenject/",
+   "assets/zenject/"
+  ]
+ },
+ {
+  "id": "messagepack",
+  "name": "MessagePack for C#",
+  "vendor": "neuecc",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/messagepack/",
+   "assets/messagepack/"
+  ]
+ },
+ {
+  "id": "leantween",
+  "name": "LeanTween",
+  "vendor": "Dented Pixel",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/leantween/",
+   "assets/leantween/"
+  ]
+ },
+ {
+  "id": "leantouch",
+  "name": "Lean Touch / Lean Pool",
+  "vendor": "Carlos Wilkes",
+  "engine": "unity",
+  "paths": [
+   "assets/leantouch/",
+   "assets/leanpool/",
+   "assets/plugins/leantouch/",
+   "assets/plugins/leanpool/"
+  ]
+ },
+ {
+  "id": "astar-pathfinding",
+  "name": "A* Pathfinding Project",
+  "vendor": "Aron Granberg",
+  "engine": "unity",
+  "paths": [
+   "assets/astarpathfindingproject/"
+  ]
+ },
+ {
+  "id": "behavior-designer",
+  "name": "Behavior Designer",
+  "vendor": "Opsive",
+  "engine": "unity",
+  "paths": [
+   "assets/behavior designer/",
+   "assets/opsive/"
+  ]
+ },
+ {
+  "id": "playmaker",
+  "name": "PlayMaker",
+  "vendor": "Hutong Games",
+  "engine": "unity",
+  "paths": [
+   "assets/playmaker/"
+  ]
+ },
+ {
+  "id": "final-ik",
+  "name": "Final IK / RootMotion",
+  "vendor": "RootMotion",
+  "engine": "unity",
+  "paths": [
+   "assets/plugins/rootmotion/",
+   "assets/rootmotion/"
+  ]
+ },
+ {
+  "id": "dreamteck",
+  "name": "Dreamteck Splines",
+  "vendor": "Dreamteck",
+  "engine": "unity",
+  "paths": [
+   "assets/dreamteck/"
+  ]
+ },
+ {
+  "id": "obi",
+  "name": "Obi physics",
+  "vendor": "Virtual Method",
+  "engine": "unity",
+  "paths": [
+   "assets/obi/"
+  ]
+ },
+ {
+  "id": "naughty-attributes",
+  "name": "NaughtyAttributes",
+  "vendor": "dbrizov",
+  "engine": "unity",
+  "paths": [
+   "assets/naughtyattributes/",
+   "assets/plugins/naughtyattributes/"
+  ]
+ },
+ {
+  "id": "starter-assets",
+  "name": "Unity Starter Assets",
+  "vendor": "Unity",
+  "engine": "unity",
+  "paths": [
+   "assets/starterassets/"
+  ]
+ },
+ {
+  "id": "parrelsync",
+  "name": "ParrelSync",
+  "vendor": "VeriorPies",
+  "engine": "unity",
+  "paths": [
+   "assets/parrelsync/"
+  ]
+ }
+]
